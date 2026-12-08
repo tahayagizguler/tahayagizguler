@@ -1,27 +1,43 @@
-<h1 align="center">Hi 👋  I'm Taha Yağız Güler!</h1>   
+# Taha Yağız Güler
 
-<h3 align="center">DevOps Engineer • Cloud Native • AI Workflows.</h3>
-<p align="center">
-Building scalable infrastructure, automating everything, and exploring intelligent systems.
-</p>
-<div align="center">
-    <img src="https://raw.githubusercontent.com/omidnikrah/profile-activity-generator/master/demo.png" />
-</div>
+**Cloud and DevOps engineer at P3 Group.** I automate infrastructure that doesn't break at 3am.
 
+[![tahayagizguler.cloud](https://img.shields.io/badge/tahayagizguler.cloud-0b0b0c?style=flat-square&logo=icloud&logoColor=7aa7ff)](https://tahayagizguler.cloud) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0b0b0c?style=flat-square&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/tahayagizguler) [![dev.to](https://img.shields.io/badge/dev.to-0b0b0c?style=flat-square&logo=devdotto&logoColor=white)](https://dev.to/tahayagizguler) [![GitLab](https://img.shields.io/badge/GitLab-0b0b0c?style=flat-square&logo=gitlab&logoColor=FC6D26)](https://gitlab.com/tahayagizguler) [![Email](https://img.shields.io/badge/yagizguler7@gmail.com-0b0b0c?style=flat-square&logo=gmail&logoColor=EA4335)](mailto:yagizguler7@gmail.com)
 
+### Stack
 
-<div align="center">
+<img src="https://skillicons.dev/icons?i=azure,aws,gcp,docker,kubernetes,terraform,ansible,githubactions,gitlab,jenkins,prometheus,grafana,python,go,bash,ts,postgres&theme=dark&perline=17" alt="Azure, AWS, GCP, Docker, Kubernetes, Terraform, Ansible, GitHub Actions, GitLab, Jenkins, Prometheus, Grafana, Python, Go, Bash, TypeScript, PostgreSQL">
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-111?style=for-the-badge&logo=firefox&logoColor=white)](https://tahayagizguler.cloud)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tahayagizguler)
-[![Dev.to](https://img.shields.io/badge/Dev.to-000?style=for-the-badge&logo=devdotto&logoColor=white)](https://dev.to/tahayagizguler)
+Also Helm, ArgoCD, Terragrunt, Databricks, ClickHouse, k6, MCP and n8n.
 
-</div>
+### Selected projects
 
+| Project | What it is | Stack |
+| --- | --- | --- |
+| [Secure container deployment on EKS](https://github.com/tahayagizguler/devops-go-webapp) | Go service on Kubernetes with Helm, ArgoCD GitOps and Ingress-NGINX, shipped through a full CI/CD pipeline | Go · Kubernetes · Helm · ArgoCD |
+| [Multi-environment infrastructure lab](https://github.com/tahayagizguler/terraform-ansible-lab) | Dev, staging and prod on AWS with isolated state per environment and strict IAM | Terraform · Terragrunt · Ansible |
+| [Oracle natural-language MCP server](https://github.com/tahayagizguler/oracle-nl-mcp-server) | Ask an Oracle database questions in plain language from Claude Code or Cursor | Python · MCP · Docker |
+| [Cloud Resume Challenge](https://github.com/tahayagizguler/cloudresumeAWS) | My portfolio site and its visitor counter, fully serverless | AWS · Terraform · Python |
 
+<details>
+<summary>How tahayagizguler.cloud runs</summary>
 
+```mermaid
+flowchart LR
+    V[Visitor] --> R[Route 53] --> CF[CloudFront] --> S3[(S3 static site)]
+    GA[GitHub Actions] -. sync on push .-> S3
+    V -. page script .-> API[API Gateway] --> L[Lambda, Python] --> DB[(DynamoDB)]
+    TF[Terraform] -. provisions .-> CF & API & DB
+```
 
-# Blog posts
+</details>
+
+### Certifications
+
+[Azure Administrator Associate (AZ-104)](https://learn.microsoft.com/en-us/users/yazgler-6110/credentials) · [Google Cloud Digital Leader](https://www.credly.com/badges/800146bf-e013-43fa-856f-4b094d72cbc1/linked_in_profile) · [Azure Fundamentals (AZ-900)](https://learn.microsoft.com/en-us/users/yazgler-6110/credentials/61b1801d43bb47a1)
+
+### Writing
+
 <!-- BLOG-POST-LIST:START -->
 - [AI Destekli Full-Stack Geliştirme: Servisler Arası İletişim ve Dockerization](https://dev.to/tahayagizguler/ai-destekli-full-stack-gelistirme-servisler-arasi-iletisim-ve-dockerization-1o9j)
 - [Mattermost Kurulumu, Zoom Entegrasyonu ve CI/CD Pipeline Bildirimleri](https://dev.to/tahayagizguler/mattermost-kurulumu-zoom-entegrasyonu-ve-cicd-pipeline-bildirimleri-e8b)
