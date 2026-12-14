@@ -4,6 +4,13 @@
 
 [![tahayagizguler.cloud](https://img.shields.io/badge/tahayagizguler.cloud-0b0b0c?style=flat-square&logo=icloud&logoColor=7aa7ff)](https://tahayagizguler.cloud) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0b0b0c?style=flat-square&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/tahayagizguler) [![dev.to](https://img.shields.io/badge/dev.to-0b0b0c?style=flat-square&logo=devdotto&logoColor=white)](https://dev.to/tahayagizguler) [![GitLab](https://img.shields.io/badge/GitLab-0b0b0c?style=flat-square&logo=gitlab&logoColor=FC6D26)](https://gitlab.com/tahayagizguler) [![Email](https://img.shields.io/badge/yagizguler7@gmail.com-0b0b0c?style=flat-square&logo=gmail&logoColor=EA4335)](mailto:yagizguler7@gmail.com)
 
+### Now
+
+- **P3 AI Engine:** building an AI-driven testing framework on Claude Code. Agents use the platform the way real users do and turn what they find into permanent automated tests, run in Azure Pipelines.
+- **Network benchmark data:** Python pipelines on Azure and Databricks that turn raw drive-test measurements into deliverables for campaigns in 10+ countries (~110 GB in a single campaign).
+
+Most of that work lives in Azure DevOps, so this profile shows my side projects.
+
 ### Stack
 
 <img src="https://skillicons.dev/icons?i=azure,aws,gcp,docker,kubernetes,terraform,ansible,githubactions,gitlab,jenkins,prometheus,grafana,python,go,bash,ts,postgres&theme=dark&perline=17" alt="Azure, AWS, GCP, Docker, Kubernetes, Terraform, Ansible, GitHub Actions, GitLab, Jenkins, Prometheus, Grafana, Python, Go, Bash, TypeScript, PostgreSQL">
@@ -14,9 +21,9 @@ Also Helm, ArgoCD, Terragrunt, Databricks, ClickHouse, k6, MCP and n8n.
 
 | Project | What it is | Stack |
 | --- | --- | --- |
-| [Secure container deployment on EKS](https://github.com/tahayagizguler/devops-go-webapp) | Go service on Kubernetes with Helm, ArgoCD GitOps and Ingress-NGINX, shipped through a full CI/CD pipeline | Go · Kubernetes · Helm · ArgoCD |
-| [Multi-environment infrastructure lab](https://github.com/tahayagizguler/terraform-ansible-lab) | Dev, staging and prod on AWS with isolated state per environment and strict IAM | Terraform · Terragrunt · Ansible |
-| [Oracle natural-language MCP server](https://github.com/tahayagizguler/oracle-nl-mcp-server) | Ask an Oracle database questions in plain language from Claude Code or Cursor | Python · MCP · Docker |
+| [Secure container deployment on EKS](https://github.com/tahayagizguler/k8s-app-deployment-go) | Go service on Kubernetes with Helm, ArgoCD GitOps and Ingress-NGINX, shipped through a full CI/CD pipeline | Go · Kubernetes · Helm · ArgoCD |
+| [Multi-environment infrastructure lab](https://github.com/tahayagizguler/terragrunt-ansible-lab) | Dev, staging and prod on AWS with isolated state per environment and strict IAM | Terraform · Terragrunt · Ansible |
+| Oracle natural-language MCP server | Ask an Oracle database questions in plain language from Claude Code or Cursor | Python · MCP · Docker |
 | [Cloud Resume Challenge](https://github.com/tahayagizguler/cloudresumeAWS) | My portfolio site and its visitor counter, fully serverless | AWS · Terraform · Python |
 
 <details>
@@ -34,7 +41,7 @@ flowchart LR
 
 ### Certifications
 
-[Azure Administrator Associate (AZ-104)](https://learn.microsoft.com/en-us/users/yazgler-6110/credentials) · [Google Cloud Digital Leader](https://www.credly.com/badges/800146bf-e013-43fa-856f-4b094d72cbc1/linked_in_profile) · [Azure Fundamentals (AZ-900)](https://learn.microsoft.com/en-us/users/yazgler-6110/credentials/61b1801d43bb47a1)
+GitHub Advanced Security (GH-500) · [Azure Administrator Associate (AZ-104)](https://learn.microsoft.com/en-us/users/yazgler-6110/credentials) · [Google Cloud Digital Leader](https://www.credly.com/badges/800146bf-e013-43fa-856f-4b094d72cbc1/linked_in_profile) · [Azure Fundamentals (AZ-900)](https://learn.microsoft.com/en-us/users/yazgler-6110/credentials/61b1801d43bb47a1)
 
 ### Writing
 
